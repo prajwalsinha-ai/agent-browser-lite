@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><title>Demo Store - Agent Browser Test</title>
+<style>body{font-family:sans-serif}</style>
+<script>var tracker = "should never appear in extracted text";</script>
+</head>
+<body>
+<nav><a href="/home">Home</a> <a href="/cart">Cart</a></nav>
+<header>Big sale banner noise</header>
+<main>
+  <h1>Demo Store</h1>
+  <p>Welcome to the demo store. We sell widgets for agents.</p>
+  <h2>Featured widget</h2>
+  <p>The Agent Widget costs 49 dollars and ships worldwide.</p>
+  <a href="/widget">View the Agent Widget</a>
+  <form>
+    <label for="email">Email address</label>
+    <input id="email" type="email" placeholder="you@example.com">
+    <label for="qty">Quantity</label>
+    <input id="qty" type="number">
+    <button type="button" onclick="document.getElementById('done').textContent='Subscribed!';">Subscribe</button>
+  </form>
+  <p id="done"></p>
+  <a href="/about">About us</a>
+</main>
+<footer>Copyright noise, privacy, terms</footer>
+</body>
+</html>
